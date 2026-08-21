@@ -1,0 +1,21 @@
+Can not merge unaligned cells
+Merged horizontally-aligned cells
++--+------+
+|  |      |
++--+------+
+|         |
++---------+
+Can not merge cell with itself
+Can not split elementary cell
+Split onto 3 cells
++--+------+
+|  |      |
++--+----+-+
+|  |    | |
++--+----+-+
+Merged vertically-aligned cells
++--+------+
+|  |      |
+|  +----+-+
+|  |    | |
++--+----+-+

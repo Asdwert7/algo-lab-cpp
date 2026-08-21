@@ -1,0 +1,16 @@
+{
+  "day_id": "42",
+  "start_point": {
+    "id": "start",
+    "x": 0,
+    "y": 0
+  },
+  "time_limit_minutes": 720,
+  "budget": 5000,
+  "score_weights": {
+    "rating": 100,
+    "diversity": 50,
+    "travel_penalty": 1,
+    "bad_weather_penalty": 80
+  }
+}

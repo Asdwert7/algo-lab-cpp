@@ -1,0 +1,84 @@
+{
+  "public": {
+    "tour_id": 42,
+    "stdin_lines": [
+      42
+    ]
+  },
+  "private": {
+    "server": {
+      "tour_id": 42,
+      "start_island": 1,
+      "max_stamps": 4,
+      "islands": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "routes": [
+        {
+          "from": 1,
+          "to": 2
+        },
+        {
+          "from": 2,
+          "to": 3
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 4,
+          "to": 5
+        }
+      ],
+      "stamps": [
+        {
+          "stamp_id": 3,
+          "island_id": 2,
+          "rarity": 7,
+          "requires": []
+        },
+        {
+          "stamp_id": 8,
+          "island_id": 3,
+          "rarity": 10,
+          "requires": [
+            3
+          ]
+        },
+        {
+          "stamp_id": 11,
+          "island_id": 1,
+          "rarity": 5,
+          "requires": []
+        },
+        {
+          "stamp_id": 15,
+          "island_id": 5,
+          "rarity": 12,
+          "requires": [
+            11
+          ]
+        },
+        {
+          "stamp_id": 21,
+          "island_id": 4,
+          "rarity": 6,
+          "requires": []
+        },
+        {
+          "stamp_id": 29,
+          "island_id": 5,
+          "rarity": 4,
+          "requires": [
+            21
+          ]
+        }
+      ]
+    }
+  }
+}

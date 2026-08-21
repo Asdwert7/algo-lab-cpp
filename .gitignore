@@ -10,3 +10,11 @@ output.txt
 
 #binary
 out
+
+#build
+.build/
+*.dSYM/
+*.o
+
+#macos
+.DS_Store

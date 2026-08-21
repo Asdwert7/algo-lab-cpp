@@ -1,0 +1,76 @@
+{
+  "public": {
+    "day_id": 42
+  },
+  "private": {
+    "server": {
+      "start_point": {
+        "id": "start",
+        "x": 0,
+        "y": 0
+      },
+      "time_limit_minutes": 720,
+      "budget": 5000,
+      "score_weights": {
+        "rating": 100,
+        "diversity": 50,
+        "travel_penalty": 1,
+        "bad_weather_penalty": 80
+      },
+      "places": [
+        {
+          "id": 101,
+          "type": "beach",
+          "x": 10,
+          "y": 20,
+          "visit_time_minutes": 90,
+          "cost": 700,
+          "rating": 8.7,
+          "weather_sensitive": true,
+          "open_from": "08:00",
+          "open_to": "20:00"
+        },
+        {
+          "id": 102,
+          "type": "cafe",
+          "x": 13,
+          "y": 18,
+          "visit_time_minutes": 40,
+          "cost": 1200,
+          "rating": 9.1,
+          "weather_sensitive": false,
+          "open_from": "10:00",
+          "open_to": "23:00"
+        },
+        {
+          "id": 103,
+          "type": "viewpoint",
+          "x": 22,
+          "y": 30,
+          "visit_time_minutes": 30,
+          "cost": 0,
+          "rating": 8.4,
+          "weather_sensitive": true,
+          "open_from": "06:00",
+          "open_to": "21:00"
+        }
+      ],
+      "weather": {
+        "101": "sunny",
+        "102": "cloudy",
+        "103": "windy"
+      },
+      "travel_time_minutes": {
+        "start:101": 25,
+        "start:102": 20,
+        "start:103": 45,
+        "101:102": 15,
+        "101:103": 30,
+        "102:101": 15,
+        "102:103": 20,
+        "103:101": 30,
+        "103:102": 20
+      }
+    }
+  }
+}
